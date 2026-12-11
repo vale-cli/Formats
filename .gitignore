@@ -1,0 +1,4 @@
+*.zip
+.DS_Store
+test/styles/config/
+test/styles/.vale-config/

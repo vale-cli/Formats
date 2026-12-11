@@ -1,0 +1,5 @@
+extends: existence
+message: Consider another word for '%s'.
+level: warning
+tokens:
+  - bar

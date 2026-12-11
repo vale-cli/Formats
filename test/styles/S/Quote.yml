@@ -1,0 +1,6 @@
+extends: existence
+message: Don't write "%s" in <code> & prose.
+level: error
+link: https://example.com/quote
+tokens:
+  - foo
